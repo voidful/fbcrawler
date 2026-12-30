@@ -1,5 +1,7 @@
 # Facebook Scrapper 
 
+[Dependencies](requirements.txt) · [Profile parser](info_scraper.py) · [Post parser](post_scraper.py)
+
 ## Usage
 
 ### Installation
